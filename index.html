@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="pt-PT" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Milites Christi — História, Fé &amp; Geopolítica</title>
+  <meta name="description" content="Análise rigorosa da História, História de Portugal, Ordens Militares e Geopolítica." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            obsidian: '#0a0b0d',
+            charcoal: '#121418',
+            amberforge: '#ff6a1a',
+            amberdim: '#d9530f',
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+          },
+        }
+      }
+    };
+  </script>
+  <style>
+    body {
+      background-color: #0a0b0d;
+      color: #f3f4f6;
+      font-family: 'Inter', system-ui, sans-serif;
+    }
+    .hero-glow {
+      box-shadow: 0 0 65px rgba(255, 106, 26, 0.30);
+    }
+    .card-hover {
+      transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+    }
+    .card-hover:hover {
+      transform: translateY(-4px);
+      border-color: rgba(255, 106, 26, 0.55);
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.55);
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-[#ff6a1a] selection:text-white">
+
+  <!-- Cabeçalho -->
+  <header class="sticky top-0 z-40 border-b border-white/10 bg-[#0a0b0d]/90 backdrop-blur-md">
+    <div class="mx-auto flex max-w-6xl items-center justify-between px-5 py-4">
+      <a href="#inicio" class="flex items-center gap-3 group">
+        <!-- Logótipo: guarda a imagem como logo.jpg na mesma pasta do index.html -->
+        <div class="relative h-10 w-10 shrink-0 overflow-hidden rounded-full border border-[#ff6a1a]/60 bg-[#121418]">
+          <img src="logo.jpg" alt="Milites Christi" class="h-full w-full object-cover"
+               onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+          <div class="hidden h-full w-full items-center justify-center bg-[#121418]">
+            <svg viewBox="0 0 100 100" class="h-8 w-8 text-[#ff6a1a]" fill="currentColor" aria-hidden="true">
+              <circle cx="50" cy="50" r="46" fill="none" stroke="currentColor" stroke-width="4" opacity="0.5"/>
+              <path d="M44 20h12v24h24v12H56v24H44V56H20V44h24V20z"/>
+            </svg>
+          </div>
+        </div>
+        <span class="font-serif text-lg font-semibold tracking-wide text-white group-hover:text-[#ff6a1a] transition-colors">
+          Milites Christi
+        </span>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-gray-300">
+        <a href="#inicio" class="hover:text-[#ff6a1a] transition-colors">Início</a>
+        <a href="#temas" class="hover:text-[#ff6a1a] transition-colors">Temas</a>
+        <a href="#episodios" class="hover:text-[#ff6a1a] transition-colors">Episódios</a>
+        <a href="#quem-somos" class="hover:text-[#ff6a1a] transition-colors">Quem Somos?</a>
+        <a href="#contactos" class="hover:text-[#ff6a1a] transition-colors">Contactos</a>
+      </nav>
+
+      <a href="https://www.youtube.com/@militeschristi-d1v?sub_confirmation=1" target="_blank" rel="noopener noreferrer"
+         class="rounded-full border border-[#ff6a1a] px-4 py-1.5 text-sm font-medium text-[#ff6a1a] hover:bg-[#ff6a1a] hover:text-white transition-colors">
+        Subscrever
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="inicio" class="relative overflow-hidden border-b border-white/10">
+    <div class="mx-auto grid max-w-6xl items-center gap-12 px-5 py-16 md:grid-cols-12 md:py-24">
+      <div class="md:col-span-7 text-center md:text-left">
+        <p class="mb-4 text-xs font-semibold uppercase tracking-[0.25em] text-[#ff6a1a]">
+          HISTÓRIA / FÉ / GEOPOLÍTICA
+        </p>
+        <h1 class="font-serif text-4xl font-bold leading-tight text-white sm:text-5xl lg:text-6xl">
+          A história ensina lições, <span class="text-[#ff6a1a]">que ecoam por séculos.</span>
+        </h1>
+        <p class="mt-6 max-w-xl text-base leading-relaxed text-gray-300 sm:text-lg mx-auto md:mx-0">
+          Análise rigorosa da História, História de Portugal, Ordens Militares e Geopolítica.
+        </p>
+        <div class="mt-8 flex flex-wrap items-center justify-center gap-4 md:justify-start">
+          <a href="#episodios"
+             class="rounded-full bg-[#ff6a1a] px-7 py-3 text-sm font-semibold text-white shadow-lg shadow-[#ff6a1a]/25 hover:bg-[#d9530f] transition-colors">
+            Explorar Episódios →
+          </a>
+          <a href="https://www.youtube.com/@militeschristi-d1v" target="_blank" rel="noopener noreferrer"
+             class="rounded-full border border-white/25 px-7 py-3 text-sm font-semibold text-white hover:border-[#ff6a1a] hover:text-[#ff6a1a] transition-colors">
+            Visitar Canal
+          </a>
+        </div>
+      </div>
+
+      <!-- Emblema circular do Hero -->
+      <div class="md:col-span-5 flex justify-center">
+        <div class="hero-glow relative h-64 w-64 rounded-full bg-gradient-to-tr from-[#ff6a1a]/40 via-[#ff6a1a] to-[#ff6a1a]/40 p-1 md:h-80 md:w-80">
+          <div class="relative h-full w-full overflow-hidden rounded-full bg-[#0a0b0d]">
+            <img src="logo.jpg" alt="Logótipo Milites Christi" class="h-full w-full object-cover"
+                 onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+            <div class="hidden h-full w-full flex-col items-center justify-center bg-[#121418] p-8 text-center">
+              <svg viewBox="0 0 120 120" class="h-32 w-32 text-[#ff6a1a]" fill="currentColor" aria-hidden="true">
+                <circle cx="60" cy="60" r="54" fill="none" stroke="currentColor" stroke-width="2.5" opacity="0.45"/>
+                <circle cx="60" cy="60" r="46" fill="none" stroke="currentColor" stroke-width="1.2" opacity="0.3"/>
+                <path d="M51 22h18l-3 28 28-3v18l-28-3 3 28H51l3-28-28 3V47l28 3-3-28z"/>
+              </svg>
+              <span class="mt-3 font-serif text-sm tracking-[0.2em] text-gray-300 uppercase">Milites Christi</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 4 pontos centrados -->
+    <div class="border-t border-white/10 bg-[#121418]/60">
+      <div class="mx-auto grid max-w-6xl grid-cols-2 gap-6 px-5 py-7 sm:grid-cols-4">
+        <div class="flex flex-col items-center justify-center text-center">
+          <span class="mb-2 h-2 w-2 rounded-full bg-[#ff6a1a]"></span>
+          <span class="text-sm font-medium text-gray-200">Fontes Verificadas</span>
+        </div>
+        <div class="flex flex-col items-center justify-center text-center">
+          <span class="mb-2 h-2 w-2 rounded-full bg-[#ff6a1a]"></span>
+          <span class="text-sm font-medium text-gray-200">Rigor Histórico</span>
+        </div>
+        <div class="flex flex-col items-center justify-center text-center">
+          <span class="mb-2 h-2 w-2 rounded-full bg-[#ff6a1a]"></span>
+          <span class="text-sm font-medium text-gray-200">Narrativa Imersiva</span>
+        </div>
+        <div class="flex flex-col items-center justify-center text-center">
+          <span class="mb-2 h-2 w-2 rounded-full bg-[#ff6a1a]"></span>
+          <span class="text-sm font-medium text-gray-200">Memória &amp; Tradição</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Temas -->
+  <section id="temas" class="mx-auto max-w-6xl px-5 py-20">
+    <div class="text-center">
+      <p class="text-xs font-semibold uppercase tracking-[0.25em] text-[#ff6a1a]">Áreas de Estudo</p>
+      <h2 class="mt-2 font-serif text-3xl font-bold text-white sm:text-4xl">Temas em Destaque</h2>
+    </div>
+    <div class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+      <div class="card-hover rounded-2xl border border-white/10 bg-[#121418] p-6">
+        <svg class="h-7 w-7 text-[#ff6a1a]" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3l8 4v6c0 5-3.5 7.5-8 8-4.5-.5-8-3-8-8V7l8-4z"/></svg>
+        <h3 class="mt-4 font-serif text-xl font-semibold text-white">Reconquista</h3>
+        <p class="mt-2 text-sm text-gray-400">As campanhas, cercos e batalhas decisivas que moldaram a Península Ibérica e Portugal.</p>
+      </div>
+      <div class="card-hover rounded-2xl border border-white/10 bg-[#121418] p-6">
+        <svg class="h-7 w-7 text-[#ff6a1a]" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v18M5 10h14"/></svg>
+        <h3 class="mt-4 font-serif text-xl font-semibold text-white">Templários</h3>
+        <p class="mt-2 text-sm text-gray-400">O legado das Ordens Militares, a sua presença em Tomar e a continuidade na Ordem de Cristo.</p>
+      </div>
+      <div class="card-hover rounded-2xl border border-white/10 bg-[#121418] p-6">
+        <svg class="h-7 w-7 text-[#ff6a1a]" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 17h18M5 17l2-7h10l2 7M12 4v6"/></svg>
+        <h3 class="mt-4 font-serif text-xl font-semibold text-white">II Guerra Mundial</h3>
+        <p class="mt-2 text-sm text-gray-400">Operações navais, terrestres e aéreas que definiram o século XX e o equilíbrio global.</p>
+      </div>
+      <div class="card-hover rounded-2xl border border-white/10 bg-[#121418] p-6">
+        <svg class="h-7 w-7 text-[#ff6a1a]" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 19h16M6 19V5l6 3 6-3v14"/></svg>
+        <h3 class="mt-4 font-serif text-xl font-semibold text-white">História de Portugal</h3>
+        <p class="mt-2 text-sm text-gray-400">Da fundação do reino aos grandes viradores estratégicos da nossa identidade nacional.</p>
+      </div>
+      <div class="card-hover rounded-2xl border border-white/10 bg-[#121418] p-6">
+        <svg class="h-7 w-7 text-[#ff6a1a]" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path stroke-linecap="round" stroke-linejoin="round" d="M3 12h18M12 3a15 15 0 010 18M12 3a15 15 0 000 18"/></svg>
+        <h3 class="mt-4 font-serif text-xl font-semibold text-white">Geopolítica</h3>
+        <p class="mt-2 text-sm text-gray-400">Como a geografia, os impérios e as rotas comerciais continuam a ditar os conflitos atuais.</p>
+      </div>
+      <div class="card-hover rounded-2xl border border-white/10 bg-[#121418] p-6">
+        <svg class="h-7 w-7 text-[#ff6a1a]" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h10M4 18h7"/></svg>
+        <h3 class="mt-4 font-serif text-xl font-semibold text-white">Análise Contemporânea</h3>
+        <p class="mt-2 text-sm text-gray-400">Leitura serena e fundamentada da atualidade internacional à luz das lições do passado.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Banner História, Fé & Tradição -->
+  <section class="border-y border-[#ff6a1a]/30 bg-gradient-to-r from-[#121418] via-[#1a120d] to-[#121418]">
+    <div class="mx-auto max-w-4xl px-5 py-16 text-center">
+      <h2 class="font-serif text-3xl font-bold text-white sm:text-4xl">História, Fé &amp; Tradição</h2>
+      <p class="mt-4 text-base leading-relaxed text-gray-300 sm:text-lg">
+        Dedicamo-nos a preservar e a narrar os episódios decisivos da História de Portugal, da História Militar e Contemporânea e da Atualidade Geopolítica.
+      </p>
+    </div>
+  </section>
+
+  <!-- Episódios & Crónicas (Numeração invertida: EP 06 a EP 01) -->
+  <section id="episodios" class="mx-auto max-w-6xl px-5 py-20">
+    <div class="flex flex-col items-start justify-between gap-6 md:flex-row md:items-end">
+      <div>
+        <p class="text-xs font-semibold uppercase tracking-[0.25em] text-[#ff6a1a]">Arquivo Audiovisual</p>
+        <h2 class="mt-2 font-serif text-3xl font-bold text-white sm:text-4xl">Episódios &amp; Crónicas</h2>
+      </div>
+      <div id="filter-bar" class="flex flex-wrap gap-2">
+        <button data-filter="Todos" class="filter-btn rounded-full bg-[#ff6a1a] px-4 py-1.5 text-xs font-semibold text-white transition-colors">Todos</button>
+        <button data-filter="Reconquista" class="filter-btn rounded-full border border-white/15 px-4 py-1.5 text-xs font-medium text-gray-300 hover:border-[#ff6a1a] hover:text-white transition-colors">Reconquista</button>
+        <button data-filter="Templários" class="filter-btn rounded-full border border-white/15 px-4 py-1.5 text-xs font-medium text-gray-300 hover:border-[#ff6a1a] hover:text-white transition-colors">Templários</button>
+        <button data-filter="II Guerra Mundial" class="filter-btn rounded-full border border-white/15 px-4 py-1.5 text-xs font-medium text-gray-300 hover:border-[#ff6a1a] hover:text-white transition-colors">II Guerra Mundial</button>
+        <button data-filter="Canal" class="filter-btn rounded-full border border-white/15 px-4 py-1.5 text-xs font-medium text-gray-300 hover:border-[#ff6a1a] hover:text-white transition-colors">Canal</button>
+      </div>
+    </div>
+
+    <div id="episodes-grid" class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3"></div>
+  </section>
+
+  <!-- Como Trabalhamos -->
+  <section class="border-t border-white/10 bg-[#121418]/40 py-20">
+    <div class="mx-auto max-w-6xl px-5">
+      <div class="text-center">
+        <p class="text-xs font-semibold uppercase tracking-[0.25em] text-[#ff6a1a]">Método</p>
+        <h2 class="mt-2 font-serif text-3xl font-bold text-white sm:text-4xl">Como Trabalhamos</h2>
+      </div>
+      <div class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+        <div class="rounded-2xl border border-white/10 bg-[#0a0b0d] p-6">
+          <span class="font-serif text-4xl font-bold text-[#ff6a1a]">01</span>
+          <h3 class="mt-3 text-lg font-semibold text-white">Investigação</h3>
+          <p class="mt-2 text-sm text-gray-400">Recolha de crónicas, fontes primárias e referências historiográficas fiáveis.</p>
+        </div>
+        <div class="rounded-2xl border border-white/10 bg-[#0a0b0d] p-6">
+          <span class="font-serif text-4xl font-bold text-[#ff6a1a]">02</span>
+          <h3 class="mt-3 text-lg font-semibold text-white">Verificação</h3>
+          <p class="mt-2 text-sm text-gray-400">Cruzamento de datas, mapas, nomes e factos antes de redigir cada guião.</p>
+        </div>
+        <div class="rounded-2xl border border-white/10 bg-[#0a0b0d] p-6">
+          <span class="font-serif text-4xl font-bold text-[#ff6a1a]">03</span>
+          <h3 class="mt-3 text-lg font-semibold text-white">Produção Visual</h3>
+          <p class="mt-2 text-sm text-gray-400">Criação de narrativa imersiva com ilustração histórica cuidada e fiel à época.</p>
+        </div>
+        <div class="rounded-2xl border border-white/10 bg-[#0a0b0d] p-6">
+          <span class="font-serif text-4xl font-bold text-[#ff6a1a]">04</span>
+          <h3 class="mt-3 text-lg font-semibold text-white">Publicação</h3>
+          <p class="mt-2 text-sm text-gray-400">Partilha no YouTube, redes sociais e neste blog educativo com fontes abertas.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quem Somos? -->
+  <section id="quem-somos" class="mx-auto max-w-6xl px-5 py-20">
+    <div class="grid items-center gap-10 lg:grid-cols-12">
+      <div class="lg:col-span-5">
+        <p class="text-xs font-semibold uppercase tracking-[0.25em] text-[#ff6a1a]">Sobre o Projeto</p>
+        <h2 class="mt-2 font-serif text-3xl font-bold text-white sm:text-4xl">Quem Somos?</h2>
+        <p class="mt-5 text-base leading-relaxed text-gray-300">
+          O <strong>Milites Christi</strong> é um espaço independente dedicado à divulgação da <strong class="text-white">História de Portugal</strong>, da <strong class="text-white">História Militar e Contemporânea</strong> e da <strong class="text-white">Atualidade Geopolítica</strong>.
+        </p>
+        <p class="mt-4 text-base leading-relaxed text-gray-400">
+          Acreditamos que compreender o passado com rigor e clareza é essencial para interpretar o presente e preservar a memória coletiva.
+        </p>
+      </div>
+      <div class="lg:col-span-7">
+        <div class="aspect-video w-full overflow-hidden rounded-2xl border border-white/15 bg-black shadow-2xl">
+          <iframe class="h-full w-full" src="https://www.youtube.com/embed/psm5ok7iKIA"
+                  title="Quem Somos? | O Que É o Milites Christi em 90 Segundos"
+                  frameborder="0"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                  allowfullscreen></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contactos -->
+  <section id="contactos" class="border-t border-white/10 bg-[#121418]/50 py-20">
+    <div class="mx-auto grid max-w-6xl gap-12 px-5 lg:grid-cols-12">
+      <div class="lg:col-span-5">
+        <p class="text-xs font-semibold uppercase tracking-[0.25em] text-[#ff6a1a]">Comunidade</p>
+        <h2 class="mt-2 font-serif text-3xl font-bold text-white sm:text-4xl">Contactos</h2>
+        <p class="mt-4 text-base leading-relaxed text-gray-300">
+          Acompanha o nosso blog, envia sugestões ou partilha a tua perspetiva através das nossas redes sociais.
+        </p>
+        <div class="mt-8 flex flex-wrap gap-3">
+          <a href="https://www.youtube.com/@militeschristi-d1v" target="_blank" rel="noopener noreferrer"
+             class="rounded-full border border-white/20 px-4 py-2 text-sm text-gray-200 hover:border-[#ff6a1a] hover:text-[#ff6a1a] transition-colors">YouTube</a>
+          <a href="https://www.tiktok.com/@militeschristi" target="_blank" rel="noopener noreferrer"
+             class="rounded-full border border-white/20 px-4 py-2 text-sm text-gray-200 hover:border-[#ff6a1a] hover:text-[#ff6a1a] transition-colors">TikTok (@militeschristi)</a>
+          <a href="https://www.instagram.com/militeschristi26" target="_blank" rel="noopener noreferrer"
+             class="rounded-full border border-white/20 px-4 py-2 text-sm text-gray-200 hover:border-[#ff6a1a] hover:text-[#ff6a1a] transition-colors">Instagram (@militeschristi26)</a>
+          <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer"
+             class="rounded-full border border-white/20 px-4 py-2 text-sm text-gray-200 hover:border-[#ff6a1a] hover:text-[#ff6a1a] transition-colors">Facebook</a>
+        </div>
+      </div>
+
+      <div class="lg:col-span-7">
+        <form action="https://formspree.io/f/SEU_ID_AQUI" method="POST"
+              class="rounded-2xl border border-white/10 bg-[#0a0b0d] p-6 sm:p-8 space-y-5">
+          <div class="grid gap-5 sm:grid-cols-2">
+            <div>
+              <label for="name" class="mb-1.5 block text-xs font-medium uppercase tracking-wider text-gray-400">Nome</label>
+              <input id="name" name="name" type="text" required placeholder="O teu nome"
+                     class="w-full rounded-xl border border-white/15 bg-[#121418] px-4 py-3 text-sm text-white placeholder-gray-500 focus:border-[#ff6a1a] focus:outline-none" />
+            </div>
+            <div>
+              <label for="email" class="mb-1.5 block text-xs font-medium uppercase tracking-wider text-gray-400">Email</label>
+              <input id="email" name="email" type="email" required placeholder="teu@email.com"
+                     class="w-full rounded-xl border border-white/15 bg-[#121418] px-4 py-3 text-sm text-white placeholder-gray-500 focus:border-[#ff6a1a] focus:outline-none" />
+            </div>
+          </div>
+          <div>
+            <label for="message" class="mb-1.5 block text-xs font-medium uppercase tracking-wider text-gray-400">Mensagem</label>
+            <textarea id="message" name="message" rows="4" required placeholder="Escreve a tua sugestão de tema ou mensagem..."
+                      class="w-full rounded-xl border border-white/15 bg-[#121418] px-4 py-3 text-sm text-white placeholder-gray-500 focus:border-[#ff6a1a] focus:outline-none"></textarea>
+          </div>
+          <button type="submit"
+                  class="w-full rounded-full bg-[#ff6a1a] px-6 py-3 text-sm font-semibold text-white hover:bg-[#d9530f] transition-colors sm:w-auto">
+            Enviar Mensagem
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Rodapé -->
+  <footer class="border-t border-white/10 bg-[#0a0b0d]">
+    <div class="mx-auto flex max-w-6xl flex-col items-center justify-between gap-4 px-5 py-8 sm:flex-row">
+      <div class="flex items-center gap-3">
+        <div class="relative h-9 w-9 shrink-0 overflow-hidden rounded-full border border-[#ff6a1a]/50 bg-[#121418]">
+          <img src="logo.jpg" alt="Milites Christi" class="h-full w-full object-cover"
+               onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+          <div class="hidden h-full w-full items-center justify-center bg-[#121418]">
+            <svg viewBox="0 0 100 100" class="h-6 w-6 text-[#ff6a1a]" fill="currentColor" aria-hidden="true">
+              <path d="M44 20h12v24h24v12H56v24H44V56H20V44h24V20z"/>
+            </svg>
+          </div>
+        </div>
+        <span class="font-serif text-base font-semibold text-white">Milites Christi</span>
+      </div>
+      <p class="text-xs text-gray-500">© 2026 Milites Christi. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- Modal de Vídeo e Fontes -->
+  <div id="video-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/85 p-4 backdrop-blur-sm">
+    <div class="relative w-full max-w-3xl overflow-hidden rounded-2xl border border-white/15 bg-[#121418] shadow-2xl">
+      <div class="flex items-center justify-between border-b border-white/10 px-5 py-4">
+        <div>
+          <span id="modal-ep" class="text-xs font-bold uppercase tracking-wider text-[#ff6a1a]"></span>
+          <h3 id="modal-title" class="font-serif text-lg font-semibold text-white sm:text-xl"></h3>
+        </div>
+        <button id="modal-close" class="rounded-full border border-white/20 px-3 py-1 text-sm text-gray-300 hover:border-[#ff6a1a] hover:text-white transition-colors">
+          Fechar ✕
+        </button>
+      </div>
+      <div class="aspect-video w-full bg-black">
+        <iframe id="modal-iframe" class="h-full w-full" src="" title="Player YouTube" frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen></iframe>
+      </div>
+      <div class="flex flex-wrap items-center justify-between gap-4 border-t border-white/10 px-5 py-4 text-sm">
+        <span id="modal-category" class="rounded-full bg-[#ff6a1a]/15 px-3 py-1 text-xs font-medium text-[#ff6a1a]"></span>
+        <a id="modal-source" href="#" target="_blank" rel="noopener noreferrer"
+           class="font-medium text-gray-300 underline decoration-[#ff6a1a]/60 underline-offset-4 hover:text-[#ff6a1a]">
+          Consultar referência histórica →
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const episodes = [
+      {
+        ep: 'EP 06',
+        id: '-I_DzxTOdaU',
+        title: 'Como D. Afonso Henriques Tomou Santarém Sem Um Cerco (1147)',
+        category: 'Reconquista',
+        source: 'https://pt.wikipedia.org/wiki/Conquista_de_Santar%C3%A9m'
+      },
+      {
+        ep: 'EP 05',
+        id: '5mxN5uLoX9Q',
+        title: 'A Batalha de Ourique (1139): A Encosta que Mudou a História de Portugal',
+        category: 'Reconquista',
+        source: 'https://pt.wikipedia.org/wiki/Batalha_de_Ourique'
+      },
+      {
+        ep: 'EP 04',
+        id: 'qmJdD4h3Ouo',
+        title: '1128: A Batalha de São Mamede Que Criou Portugal',
+        category: 'Reconquista',
+        source: 'https://pt.wikipedia.org/wiki/Batalha_de_S%C3%A3o_Mamede'
+      },
+      {
+        ep: 'EP 03',
+        id: '_Q3gPpSzXNs',
+        title: 'O Segredo dos Templários Que Sobreviveu em Portugal',
+        category: 'Templários',
+        source: 'https://pt.wikipedia.org/wiki/Ordem_dos_Templ%C3%A1rios'
+      },
+      {
+        ep: 'EP 02',
+        id: '8w-1E0VS-kM',
+        title: 'O Fim do Yamato: Como 386 Aviões Afundaram o Gigante',
+        category: 'II Guerra Mundial',
+        source: 'https://pt.wikipedia.org/wiki/Coura%C3%A7ado_japon%C3%AAs_Yamato'
+      },
+      {
+        ep: 'EP 01',
+        id: 'psm5ok7iKIA',
+        title: 'Quem Somos? | O Que É o Milites Christi em 90 Segundos',
+        category: 'Canal',
+        source: 'https://www.youtube.com/@militeschristi-d1v'
+      }
+    ];
+
+    const grid = document.getElementById('episodes-grid');
+    const modal = document.getElementById('video-modal');
+    const modalIframe = document.getElementById('modal-iframe');
+    const modalEp = document.getElementById('modal-ep');
+    const modalTitle = document.getElementById('modal-title');
+    const modalCategory = document.getElementById('modal-category');
+    const modalSource = document.getElementById('modal-source');
+    const modalClose = document.getElementById('modal-close');
+
+    function renderEpisodes(filter = 'Todos') {
+      const list = filter === 'Todos' ? episodes : episodes.filter(e => e.category === filter);
+      grid.innerHTML = list.map(e => `
+        <article class="card-hover flex cursor-pointer flex-col overflow-hidden rounded-2xl border border-white/10 bg-[#121418]"
+                 onclick="openModal('${e.id}')">
+          <div class="relative aspect-video w-full overflow-hidden bg-black">
+            <img src="https://img.youtube.com/vi/${e.id}/hqdefault.jpg" alt="${e.title}"
+                 class="h-full w-full object-cover opacity-90 transition-opacity hover:opacity-100" loading="lazy" />
+            <span class="absolute left-3 top-3 rounded-full bg-[#0a0b0d]/85 px-3 py-1 text-xs font-bold tracking-wider text-[#ff6a1a] border border-[#ff6a1a]/40">
+              ${e.ep}
+            </span>
+          </div>
+          <div class="flex flex-1 flex-col p-5">
+            <span class="text-xs font-medium uppercase tracking-wider text-gray-400">${e.category}</span>
+            <h3 class="mt-2 font-serif text-lg font-semibold leading-snug text-white">${e.title}</h3>
+            <span class="mt-auto pt-4 text-xs font-semibold text-[#ff6a1a]">Ver episódio &amp; fontes →</span>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    function openModal(id) {
+      const ep = episodes.find(e => e.id === id);
+      if (!ep) return;
+      modalEp.textContent = ep.ep;
+      modalTitle.textContent = ep.title;
+      modalCategory.textContent = ep.category;
+      modalSource.href = ep.source;
+      modalIframe.src = `https://www.youtube.com/embed/${ep.id}?autoplay=1`;
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeModal() {
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      modalIframe.src = '';
+    }
+
+    modalClose.addEventListener('click', closeModal);
+    modal.addEventListener('click', (e) => { if (e.target === modal) closeModal(); });
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeModal(); });
+
+    document.querySelectorAll('.filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.filter-btn').forEach(b => {
+          b.className = 'filter-btn rounded-full border border-white/15 px-4 py-1.5 text-xs font-medium text-gray-300 hover:border-[#ff6a1a] hover:text-white transition-colors';
+        });
+        btn.className = 'filter-btn rounded-full bg-[#ff6a1a] px-4 py-1.5 text-xs font-semibold text-white transition-colors';
+        renderEpisodes(btn.dataset.filter);
+      });
+    });
+
+    renderEpisodes();
+  </script>
+</body>
+</html>
